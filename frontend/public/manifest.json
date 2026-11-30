@@ -1,0 +1,16 @@
+{
+  "name": "JAN SETU – Simplifying Public Systems",
+  "short_name": "Jan Setu",
+  "description": "One conversation. Every service. Guided completion. AI-Powered Public Service Navigator.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF9F5",
+  "theme_color": "#0F1D36",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ]
+}

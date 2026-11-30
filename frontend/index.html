@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32' fill='%230F1D36'><rect width='32' height='32' rx='6' fill='%230F1D36'/><text x='16' y='23' font-size='20' text-anchor='middle' fill='%23F59E0B' font-family='serif' font-weight='bold'>ಜ</text></svg>" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>JAN SETU – Simplifying Public Systems | AI Public Service Navigator</title>
+    <meta name="description" content="Jan Setu – One conversation. Every service. Guided completion. AI-powered citizen public service navigator for Indian government schemes." />
+    <meta name="theme-color" content="#0F1D36" />
+    <link rel="manifest" href="/manifest.json" />
+
+    <!-- Google Fonts: Inter & Merriweather & Kannada & Devanagari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Merriweather:ital,wght@0,400;0,700;0,900;1,400&family=Noto+Sans+Kannada:wght@400;600;700;800&family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="bg-[#FBF9F5] text-stone-900 antialiased selection:bg-amber-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
