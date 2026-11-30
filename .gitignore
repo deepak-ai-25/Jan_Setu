@@ -1,16 +1,23 @@
-# Python
+# Python cache and virtual environments
 __pycache__/
 *.py[cod]
-*$py.class
-.venv/
-env/
 venv/
-*.sqlite3-journal
+.venv/
+backend/venv/
 
-# Node & Frontend
+# Node dependencies and build files
 node_modules/
 frontend/node_modules/
 frontend/dist/
 dist/
-.DS_Store
-Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+# Large model
+backend/models/easyocr/craft_mlt_25k.pth
